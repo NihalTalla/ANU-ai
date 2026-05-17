@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "email": {
+      "value": "nihaltalla3430@gmail.com",
+      "updated": "2026-04-13"
+    }
+  },
+  "preferences": {
+    "person_ice_cream_preference": {
+      "value": "Likes ice cream very much",
+      "updated": "2026-04-13"
+    }
+  },
+  "projects": {},
+  "relationships": {
+    "nihaltalla3430_relationship": {
+      "value": "friend",
+      "updated": "2026-04-08"
+    },
+    "friend_email_Jolam_Ramudu": {
+      "value": "jolamramudu@gmail.com",
+      "updated": "2026-04-13"
+    }
+  },
+  "wishes": {},
+  "notes": {}
+}
